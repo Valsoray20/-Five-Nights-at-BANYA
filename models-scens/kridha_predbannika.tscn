@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dvtsqrqyg4rq4"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_g4v7s"]
+size = Vector3(1.9462433, 0.22314453, 1)
+
+[node name="kridha_predbannika" type="StaticBody3D" unique_id=1779145366]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.1058456, 0, 0, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=2130535629]
+transform = Transform3D(1.0547549, 0.2443022, 0, -0.26573083, 0.96969914, 0, 0, 0, 8.05506, -0.04920608, 0.1203397, 0)
+mesh = SubResource("BoxMesh_g4v7s")

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://c6f5kcgl4srps"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_g4v7s"]
+size = Vector3(1, 1, 1.4819336)
+
+[sub_resource type="PrismMesh" id="PrismMesh_g4v7s"]
+
+[node name="saray" type="StaticBody3D" unique_id=1643757071]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=150556351]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5056796, -0.2409668)
+mesh = SubResource("BoxMesh_g4v7s")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=1431215475]
+transform = Transform3D(1.1266783, 0, 0, 0, 0.15796578, 0, 0, 0, 1.606518, 0, 1.069057, -0.24261719)
+mesh = SubResource("PrismMesh_g4v7s")

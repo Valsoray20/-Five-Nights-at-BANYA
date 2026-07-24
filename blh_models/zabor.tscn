@@ -1,0 +1,144 @@
+[gd_scene format=3 uid="uid://bu11u2ig1xwex"]
+
+[ext_resource type="ArrayMesh" uid="uid://emtreosb01ut" path="res://krut_models/Untitled.obj" id="1_kimp1"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g4v7s"]
+albedo_color = Color(6.9187955e-08, 0.16859019, 0.037178718, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_g4v7s"]
+material = SubResource("StandardMaterial3D_g4v7s")
+
+[node name="zabor" type="Node3D" unique_id=680756630]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5210695, 0, -2.4316626)
+
+[node name="Untitled" type="MeshInstance3D" parent="." unique_id=493762165]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 7.450886, 0, -0.31293535)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled2" type="MeshInstance3D" parent="." unique_id=1218571929]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 7.450886, 0, -6.2923822)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled3" type="MeshInstance3D" parent="." unique_id=1414317762]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 7.450886, 0, -12.270489)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled4" type="MeshInstance3D" parent="." unique_id=1938242280]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 7.450886, 0, -18.249935)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled5" type="MeshInstance3D" parent="." unique_id=1836936109]
+transform = Transform3D(1, 0, 4.4107437e-06, 0, 1, 0, -4.4107437e-06, 0, 1, 4.5165424, 0, -21.25552)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled6" type="MeshInstance3D" parent="." unique_id=415622718]
+transform = Transform3D(1, 0, 4.4107437e-06, 0, 1, 0, -4.4107437e-06, 0, 1, -1.4629047, 0, -21.255493)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled7" type="MeshInstance3D" parent="." unique_id=1580403265]
+transform = Transform3D(1, 0, 4.4107437e-06, 0, 1, 0, -4.4107437e-06, 0, 1, -7.4410105, 0, -21.255466)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled8" type="MeshInstance3D" parent="." unique_id=853935813]
+transform = Transform3D(1, 0, 4.4107437e-06, 0, 1, 0, -4.4107437e-06, 0, 1, -13.420457, 0, -21.25544)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled9" type="MeshInstance3D" parent="." unique_id=20665582]
+transform = Transform3D(1, 0, 4.4107437e-06, 0, 1, 0, -4.4107437e-06, 0, 1, -19.347939, 0, -21.25552)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled10" type="MeshInstance3D" parent="." unique_id=1699072072]
+transform = Transform3D(1, 0, 4.4107437e-06, 0, 1, 0, -4.4107437e-06, 0, 1, -25.327385, 0, -21.255493)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled11" type="MeshInstance3D" parent="." unique_id=1174761642]
+transform = Transform3D(1, 0, 4.4107437e-06, 0, 1, 0, -4.4107437e-06, 0, 1, -31.30549, 0, -21.255466)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled12" type="MeshInstance3D" parent="." unique_id=1175071550]
+transform = Transform3D(1, 0, 4.4107437e-06, 0, 1, 0, -4.4107437e-06, 0, 1, -37.284935, 0, -21.25544)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled13" type="MeshInstance3D" parent="." unique_id=1466582964]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 7.450886, 0, 23.574062)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled14" type="MeshInstance3D" parent="." unique_id=1511913469]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 7.450886, 0, 17.59462)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled15" type="MeshInstance3D" parent="." unique_id=885675712]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 7.450886, 0, 11.616517)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled16" type="MeshInstance3D" parent="." unique_id=2108499050]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 7.450886, 0, 5.637068)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled17" type="MeshInstance3D" parent="." unique_id=262648633]
+transform = Transform3D(0.0017871008, 0, 0.9999984, 0, 1, 0, -0.9999984, 0, 0.0017871008, -40.244656, 0, 5.4379826)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled18" type="MeshInstance3D" parent="." unique_id=810754019]
+transform = Transform3D(0.0017871008, 0, 0.9999984, 0, 1, 0, -0.9999984, 0, 0.0017871008, -40.255344, 0, 11.417419)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled19" type="MeshInstance3D" parent="." unique_id=2083407682]
+transform = Transform3D(0.0017871008, 0, 0.9999984, 0, 1, 0, -0.9999984, 0, 0.0017871008, -40.266026, 0, 17.395515)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled20" type="MeshInstance3D" parent="." unique_id=1081952528]
+transform = Transform3D(0.0017871008, 0, 0.9999984, 0, 1, 0, -0.9999984, 0, 0.0017871008, -40.27671, 0, 23.37495)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled21" type="MeshInstance3D" parent="." unique_id=53400582]
+transform = Transform3D(-0.9999984, 0, 0.0017826464, 0, 1, 0, -0.0017826464, 0, -0.9999984, -37.347744, 0, 26.385777)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled22" type="MeshInstance3D" parent="." unique_id=1902003562]
+transform = Transform3D(-0.9999984, 0, 0.0017826464, 0, 1, 0, -0.0017826464, 0, -0.9999984, -31.368305, 0, 26.396435)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled23" type="MeshInstance3D" parent="." unique_id=620132542]
+transform = Transform3D(-0.9999984, 0, 0.0017826464, 0, 1, 0, -0.0017826464, 0, -0.9999984, -25.39021, 0, 26.40709)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled24" type="MeshInstance3D" parent="." unique_id=452346316]
+transform = Transform3D(-0.9999984, 0, 0.0017826464, 0, 1, 0, -0.0017826464, 0, -0.9999984, -19.410774, 0, 26.417751)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled25" type="MeshInstance3D" parent="." unique_id=368682951]
+transform = Transform3D(-0.9999984, 0, 0.0017826464, 0, 1, 0, -0.0017826464, 0, -0.9999984, -13.483303, 0, 26.428421)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled26" type="MeshInstance3D" parent="." unique_id=2057587744]
+transform = Transform3D(-0.9999984, 0, 0.0017826464, 0, 1, 0, -0.0017826464, 0, -0.9999984, -7.503866, 0, 26.43908)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled27" type="MeshInstance3D" parent="." unique_id=52582323]
+transform = Transform3D(-0.9999984, 0, 0.0017826464, 0, 1, 0, -0.0017826464, 0, -0.9999984, -1.5257704, 0, 26.449738)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled28" type="MeshInstance3D" parent="." unique_id=164864805]
+transform = Transform3D(-0.9999984, 0, 0.0017826464, 0, 1, 0, -0.0017826464, 0, -0.9999984, 4.453663, 0, 26.460396)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled29" type="MeshInstance3D" parent="." unique_id=1517944195]
+transform = Transform3D(0.0017871008, 0, 0.9999984, 0, 1, 0, -0.9999984, 0, 0.0017871008, -40.20197, 0, -18.448969)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled30" type="MeshInstance3D" parent="." unique_id=1025201144]
+transform = Transform3D(0.0017871008, 0, 0.9999984, 0, 1, 0, -0.9999984, 0, 0.0017871008, -40.212658, 0, -12.469542)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled31" type="MeshInstance3D" parent="." unique_id=1645853375]
+transform = Transform3D(0.0017871008, 0, 0.9999984, 0, 1, 0, -0.9999984, 0, 0.0017871008, -40.22334, 0, -6.4914494)
+mesh = ExtResource("1_kimp1")
+
+[node name="Untitled32" type="MeshInstance3D" parent="." unique_id=1068847291]
+transform = Transform3D(0.0017871008, 0, 0.9999984, 0, 1, 0, -0.9999984, 0, 0.0017871008, -40.234024, 0, -0.5120106)
+mesh = ExtResource("1_kimp1")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=129434794]
+transform = Transform3D(24.064177, 0, 0, 0, 1, 0, 0, 0, 24.04735, -16.519865, 0, 2.431417)
+mesh = SubResource("PlaneMesh_g4v7s")

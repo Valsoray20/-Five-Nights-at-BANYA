@@ -6,6 +6,7 @@ extends Camera3D
 var initial_yaw: float
 var yaw: float = 0.0
 var yaw_limit: float
+var is_locked: bool = false 
 
 func _ready():
 	initial_yaw = rotation.y
@@ -13,6 +14,13 @@ func _ready():
 	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 
 func _input(event):
+
+	if is_locked:
+
+		if event.is_action_pressed("ui_cancel"):
+			Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+		return 
+
 	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
 		var mouse_pos = event.position
 		var from = project_ray_origin(mouse_pos)
@@ -31,16 +39,19 @@ func _input(event):
 			elif collider is Node3D and collider.get_parent().has_method("interact"):
 				collider.get_parent().interact()
 	
+
 	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_RIGHT:
 		if event.pressed:
 			Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 		else:
 			Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 
+
 	if Input.is_mouse_button_pressed(MOUSE_BUTTON_RIGHT) and event is InputEventMouseMotion:
 		yaw -= event.relative.x * mouse_sensitivity * 0.01
 		yaw = clampf(yaw, -yaw_limit, yaw_limit)
 		rotation.y = initial_yaw + yaw
+
 
 	if event.is_action_pressed("ui_cancel"):
 		Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
