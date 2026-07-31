@@ -1,3 +1,4 @@
+#progres_bar
 extends ProgressBar
 
 func set_heat_progress(ratio: float):

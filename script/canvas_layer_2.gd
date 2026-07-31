@@ -1,3 +1,4 @@
+#interfeis_camer
 extends CanvasLayer
 
 # --- ИНТЕРФЕЙС ---

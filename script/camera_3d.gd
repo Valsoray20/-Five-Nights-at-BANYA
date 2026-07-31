@@ -1,3 +1,4 @@
+#camera_igroka
 extends Camera3D
 
 @export var mouse_sensitivity: float = 0.1

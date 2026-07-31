@@ -1,10 +1,25 @@
 [gd_scene format=3 uid="uid://bmd03icndn45w"]
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ir8tq"]
+albedo_color = Color(0.22008738, 0.22008738, 0.22008738, 1)
+
 [sub_resource type="BoxMesh" id="BoxMesh_g4v7s"]
+material = SubResource("StandardMaterial3D_ir8tq")
 size = Vector3(1, 1.0205078, 0.8629298)
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_logom"]
+albedo_color = Color(0.19434929, 0.19434926, 0.19434926, 1)
+
 [sub_resource type="BoxMesh" id="BoxMesh_yf5fn"]
+material = SubResource("StandardMaterial3D_logom")
 size = Vector3(0.025268555, 1.0526733, 0.94091797)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bohk6"]
+albedo_color = Color(2.0236275, 0.79225487, 0, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_57qmd"]
+material = SubResource("StandardMaterial3D_bohk6")
+size = Vector3(0.8058505, 0.0034179688, 0.8809204)
 
 [node name="StaticBody3D" type="StaticBody3D" unique_id=1684833301]
 transform = Transform3D(2.4802048, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
@@ -28,3 +43,7 @@ mesh = SubResource("BoxMesh_g4v7s")
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1148047378]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.04699059, 0.5714622, 0.518589)
 mesh = SubResource("BoxMesh_yf5fn")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="." unique_id=1011515187]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.36245906, 0.079833984, 0.5104006)
+mesh = SubResource("BoxMesh_57qmd")

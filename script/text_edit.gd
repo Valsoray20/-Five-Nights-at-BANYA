@@ -1,3 +1,4 @@
+#Shetchik_temper
 extends Label
 
 var counter: int = 25

@@ -1,3 +1,4 @@
+#polka_s_drovami
 extends StaticBody3D
 
 @export var log_meshes: Array[MeshInstance3D]

@@ -1,3 +1,4 @@
+#control_progresbar,zagimatelnayaknopka,knopka_obratno_k_stolu
 extends Control
 
 @export var stove_node: Node

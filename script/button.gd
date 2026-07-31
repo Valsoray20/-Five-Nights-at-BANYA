@@ -1,3 +1,4 @@
+#zagimatelnaya_knopka
 extends Button
 
 @export var progress_bar: ProgressBar
@@ -17,7 +18,7 @@ func _process(delta):
 
 		# Запускаем анимацию, если она не проигрывается
 		if animation_player and not animation_player.is_playing():
-			animation_player.play("plus_drova")
+			animation_player.play("new_animation")
 
 		if hold_time >= REQUIRED_TIME:
 			# Попытаться взять бревно и нагреть
