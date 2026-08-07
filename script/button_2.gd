@@ -1,3 +1,4 @@
+#knopka_obratno_k_stolu
 extends Button
 
 @export var stove_node: Node3D

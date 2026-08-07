@@ -8,7 +8,7 @@ albedo_color = Color(6.9187955e-08, 0.16859019, 0.037178718, 1)
 [sub_resource type="PlaneMesh" id="PlaneMesh_g4v7s"]
 material = SubResource("StandardMaterial3D_g4v7s")
 
-[node name="zabor" type="Node3D" unique_id=680756630]
+[node name="zabor" type="MeshInstance3D" unique_id=406009305]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5210695, 0, -2.4316626)
 
 [node name="Untitled" type="MeshInstance3D" parent="." unique_id=493762165]

@@ -1,10 +1,9 @@
+#interfeis_camer
 extends CanvasLayer
 
-# --- ИНТЕРФЕЙС ---
 @export var map_ui: Control
 @export var exit_button: Button
 
-# --- КАМЕРЫ ---
 @export var player_camera: Camera3D
 @export var start_camera: Camera3D
 @export var cam_1: Camera3D
@@ -12,11 +11,10 @@ extends CanvasLayer
 @export var cam_3: Camera3D
 @export var cam_4: Camera3D
 
-# --- КНОПКИ ---
-@export var btn_1: Button
-@export var btn_2: Button
-@export var btn_3: Button
-@export var btn_4: Button
+@export var btn_1: TextureButton
+@export var btn_2: TextureButton
+@export var btn_3: TextureButton
+@export var btn_4: TextureButton
 
 var is_monitor_open: bool = false
 
@@ -24,8 +22,7 @@ func _ready():
 	map_ui.visible = false
 	player_camera.current = true
 	player_camera.is_locked = false
-	
-	# Подключаем каждую кнопку к своей камере
+
 	btn_1.pressed.connect(_activate_camera.bind(cam_1))
 	btn_2.pressed.connect(_activate_camera.bind(cam_2))
 	btn_3.pressed.connect(_activate_camera.bind(cam_3))

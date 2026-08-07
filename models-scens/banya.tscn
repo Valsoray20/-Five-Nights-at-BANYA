@@ -13,19 +13,16 @@
 [node name="Node3D" type="Node3D" unique_id=95251179]
 
 [node name="poll" parent="." unique_id=652662122 instance=ExtResource("1_t8xtu")]
-transform = Transform3D(4.152004, 0, 0, 0, 14.855072, 0, 0, 0, 5.0147643, 0.1315968, -0.26052547, 0.8954818)
+transform = Transform3D(4.152004, 0, 0, 0, 14.855072, 0, 0, 0, 7.5975537, 0.1315968, -0.26052547, -1.6342106)
 
 [node name="stol" parent="." unique_id=1991368259 instance=ExtResource("2_1o0ji")]
-transform = Transform3D(1, 0, 0, 0, 1.4236288, 0, 0, 0, 1, 2.9296243, 0, -1.5054789)
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1.4236288, 0, -1, 0, -4.371139e-08, 2.6975956, 0, -1.1224066)
 
 [node name="stul" parent="." unique_id=999431638 instance=ExtResource("3_6w2qe")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7854582, 0, -2.5082026)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 3.488263, 0, 0.14664876)
 
 [node name="StaticBody3D" parent="." unique_id=274080957 instance=ExtResource("4_1o0ji")]
-transform = Transform3D(-2.052136e-07, 0, 1.0137328, 0, 1.187291, 0, -4.69474, 0, -4.431167e-08, 4.2145586, 0, -1.7714477)
-
-[node name="StaticBody3D2" parent="." unique_id=315098584 instance=ExtResource("4_1o0ji")]
-transform = Transform3D(-8.218772, 0, 8.883811e-08, 0, 1.187291, 0, -7.1850786e-07, 0, -1.0161895, 0.27400112, 0, -4.090595)
+transform = Transform3D(-2.937592e-07, 0, 1.0137328, 0, 1.187291, 0, -6.720427, 0, -4.431167e-08, 4.2145586, 0, -0.76162183)
 
 [node name="stena s oknom" parent="." unique_id=699038529 instance=ExtResource("5_6w2qe")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1.1981686, 0, -1, 0, -4.371139e-08, -3.9400525, 0, 1.0071158)
@@ -55,7 +52,34 @@ transform = Transform3D(0.33295023, 0, 0, 0, 1, 0, 0, 0, 1, -3.841571, 0, 5.9831
 transform = Transform3D(0.33295023, 0, 0, 0, 1, 0, 0, 0, 1, 4.0845346, 0, 5.983141)
 
 [node name="krisha" parent="." unique_id=1656628909 instance=ExtResource("8_iinle")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.0564635, 0, 3.5368805, -0.15120745)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1.7305208, -0.012328148, 3.536881, -2.5440373)
 
 [node name="kridha_predbannika" parent="." unique_id=1779145366 instance=ExtResource("9_iinle")]
 transform = Transform3D(-4.371139e-08, 0, -1.0393486, 0, 1, 0, 1, 0, -4.543137e-08, 0.101642966, 3.5543537, 5.1225758)
+
+[node name="stena s dveru2" parent="." unique_id=763498154 instance=ExtResource("6_utqgn")]
+transform = Transform3D(-1.1006727, 0, 8.749003e-08, 0, 1.1877949, 0, -9.6223864e-08, 0, -1.0007693, -0.5380974, 0, -4.008689)
+
+[node name="StaticBody3D6" parent="." unique_id=1643356673 instance=ExtResource("4_1o0ji")]
+transform = Transform3D(2.203321, 0, 0, 0, 1.187291, 0, 0, 0, 1.0157497, 3.0705984, 0, -4.003718)
+
+[node name="StaticBody3D7" parent="." unique_id=1060026006 instance=ExtResource("4_1o0ji")]
+transform = Transform3D(0.83364415, 0, 0, 0, 1.187291, 0, 0, 0, 1.0157497, -0.18920887, 0, -4.003718)
+
+[node name="stena s dveru3" parent="." unique_id=1757854044 instance=ExtResource("6_utqgn")]
+transform = Transform3D(-5.2672224e-08, 0, 1.205, 0, 1.205, 0, -1.205, 0, -5.2672224e-08, -0.011138678, 0, -4.919939)
+
+[node name="stena_obichnaya3" parent="." unique_id=466842005 instance=ExtResource("4_1o0ji")]
+transform = Transform3D(-4.632408e-08, 0, 1.0064397, 0, 1.1933687, 0, -1.0597714, 0, -4.3992877e-08, -0.038760006, 0, -4.5069532)
+
+[node name="stena_obichnaya4" parent="." unique_id=651433659 instance=ExtResource("4_1o0ji")]
+transform = Transform3D(-4.632408e-08, 0, 1.0064397, 0, 1.1933687, 0, -1.0597714, 0, -4.3992877e-08, -0.038760006, 0, -8.650484)
+
+[node name="StaticBody3D4" parent="." unique_id=1128087162 instance=ExtResource("4_1o0ji")]
+transform = Transform3D(-2.3165272e-07, 0, 1.0137328, 0, 1.187291, 0, -5.2995963, 0, -4.431167e-08, 4.2145586, 0, -6.4457746)
+
+[node name="StaticBody3D8" parent="." unique_id=2078743832 instance=ExtResource("4_1o0ji")]
+transform = Transform3D(-8.211183, 0, 8.8518654e-08, 0, 1.187291, 0, -7.178444e-07, 0, -1.0125353, 0.22880578, 0, -9.129684)
+
+[node name="StaticBody3D9" parent="." unique_id=1314094131 instance=ExtResource("4_1o0ji")]
+transform = Transform3D(-2.3165272e-07, 0, 1.0137328, 0, 1.187291, 0, -5.2995963, 0, -4.431167e-08, -3.911937, 0, -6.4457746)

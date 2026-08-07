@@ -1,3 +1,4 @@
+#nod3d_pechka
 extends Node3D
 
 signal camera_approached

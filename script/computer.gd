@@ -1,3 +1,4 @@
+#nonitor
 extends StaticBody3D
 
 
