@@ -36,3 +36,11 @@ func close():
 	
 	if counter_label:
 		counter_label.window_closed()
+
+
+func return_to_stone() -> void:
+	pass 
+
+
+func return_to_original_position() -> void:
+	pass

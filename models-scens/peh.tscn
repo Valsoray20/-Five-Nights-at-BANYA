@@ -22,7 +22,7 @@ material = SubResource("StandardMaterial3D_bohk6")
 size = Vector3(0.8058505, 0.0034179688, 0.8809204)
 
 [node name="StaticBody3D" type="StaticBody3D" unique_id=1684833301]
-transform = Transform3D(2.4802048, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+transform = Transform3D(1.5338534, 0, 0, 0, 1, 0, 0, 0, 1, -0.10957813, 0, 0)
 
 [node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=218037042]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.08871957, -0.43757892, 0.5798032, 0.038701415)

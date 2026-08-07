@@ -1,0 +1,99 @@
+[gd_scene format=3 uid="uid://bkxwywxoaepnn"]
+
+[ext_resource type="Script" uid="uid://bc73b6407fxvb" path="res://script/node_3d.gd" id="1_glia3"]
+[ext_resource type="Script" uid="uid://dc33anij08kr5" path="res://script/axe.gd" id="2_16obs"]
+[ext_resource type="PackedScene" uid="uid://bu11u2ig1xwex" path="res://blh_models/zabor.tscn" id="2_glia3"]
+[ext_resource type="PackedScene" uid="uid://bj8mpmlw1fndi" path="res://models-scens/topor.tscn" id="3_16obs"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g4v7s"]
+size = Vector3(0.5214844, 1.6228027, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_g4v7s"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_yf5fn"]
+height = 1.9172363
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_yf5fn"]
+size = Vector3(8.681519, 0.414917, 18.2155)
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_glia3"]
+sky_top_color = Color(0.05882353, 0.07058824, 0.16078432, 1)
+sky_horizon_color = Color(0.14509805, 0.16862746, 0.3254902, 1)
+sky_curve = 0.4392249
+sky_energy_multiplier = 4.55
+sun_curve = 0.06306744
+
+[sub_resource type="Sky" id="Sky_53b34"]
+sky_material = SubResource("ProceduralSkyMaterial_glia3")
+
+[sub_resource type="Environment" id="Environment_16obs"]
+background_mode = 2
+sky = SubResource("Sky_53b34")
+ambient_light_color = Color(0, 0, 0.14509805, 1)
+reflected_light_source = 2
+
+[node name="Node3D" type="Node3D" unique_id=1960007870]
+script = ExtResource("1_glia3")
+
+[node name="markers" type="Node3D" parent="." unique_id=930025994]
+
+[node name="Marker3D" type="Marker3D" parent="markers" unique_id=493457556]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 15.858486, -15.9152565)
+
+[node name="Marker3D2" type="Marker3D" parent="markers" unique_id=85328806]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 16.08559, 16.023113)
+
+[node name="Axe" type="CharacterBody3D" parent="." unique_id=2103238766 node_paths=PackedStringArray("left_marker", "right_marker")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 14.691457, 0)
+script = ExtResource("2_16obs")
+left_marker = NodePath("../markers/Marker3D")
+right_marker = NodePath("../markers/Marker3D2")
+
+[node name="topor" parent="Axe" unique_id=784674473 instance=ExtResource("3_16obs")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Axe" unique_id=608027898]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.01171875, 1.7444906, 0)
+shape = SubResource("BoxShape3D_g4v7s")
+
+[node name="Log" type="StaticBody3D" parent="." unique_id=337875452 groups=["log"]]
+transform = Transform3D(6.767763, 0, 0, 0, 4.0888796, 0, 0, 0, 5.8095098, 0, 4.0965977, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Log" unique_id=265647236]
+mesh = SubResource("CylinderMesh_g4v7s")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Log" unique_id=32656823]
+transform = Transform3D(0.99999976, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.041382074, 0)
+shape = SubResource("CylinderShape3D_yf5fn")
+
+[node name="floor" type="StaticBody3D" parent="." unique_id=1339045228 groups=["floor"]]
+transform = Transform3D(2.5586298, 0, 0, 0, 3.938103, 0, 0, 0, 2.7148874, 85.97858, 0, 0)
+
+[node name="zabor" parent="floor" unique_id=406009305 instance=ExtResource("2_glia3")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="floor" unique_id=1107974659]
+transform = Transform3D(0.9999999, 0, 0, 0, 0.99997103, 0, 0, 0, 0.9999539, -33.441765, -0.32216945, 1.0115502)
+shape = SubResource("BoxShape3D_yf5fn")
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=1063374201]
+
+[node name="Button" type="Button" parent="UI" unique_id=503047310]
+modulate = Color(1, 1, 1, 0.19607843)
+self_modulate = Color(1, 1, 1, 0.19607843)
+offset_right = 1152.0
+offset_bottom = 645.0
+
+[node name="ScoreLabel" type="Label" parent="UI" unique_id=1336424450]
+offset_left = 18.0
+offset_top = 11.0
+offset_right = 140.0
+offset_bottom = 63.0
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=26702604]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 17.540684, 10.428756, 0)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=290562044]
+transform = Transform3D(-0.16531157, -0.898866, 0.405847, -0.07565064, 0.42185336, 0.9035024, -0.9833357, 0.11865687, -0.13773702, 0, 25.865211, 0)
+light_energy = 2.275
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1985890006]
+environment = SubResource("Environment_16obs")
