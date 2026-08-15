@@ -5,10 +5,19 @@ signal camera_left
 
 @export var camera_marker: Marker3D
 @export var transition_duration: float = 0.8
+@export var interaction_area: Area3D
 
 var original_camera_transform: Transform3D
 var is_viewing: bool = false
 var tween: Tween
+
+func _ready():
+	if interaction_area:
+		interaction_area.input_event.connect(_on_area_input)
+
+func _on_area_input(_camera, event, _position, _normal, _shape_idx):
+	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
+		interact()
 
 func interact():
 	if is_viewing: return
