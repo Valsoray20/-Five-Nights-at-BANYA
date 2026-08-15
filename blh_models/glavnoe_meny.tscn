@@ -3,7 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://c4fiqsnd3i7s3" path="res://models-scens/banya.tscn" id="1_ejt3r"]
 [ext_resource type="PackedScene" uid="uid://bu11u2ig1xwex" path="res://blh_models/zabor.tscn" id="2_adf3i"]
 [ext_resource type="Script" uid="uid://2ax0wq3yu3lh" path="res://script/glav_meny.gd" id="3_n1s6t"]
-[ext_resource type="PackedScene" uid="uid://lsg6p7cpf2t1" path="res://blh_models/perehod.tscn" id="4_n1s6t"]
+[ext_resource type="PackedScene" uid="uid://d2p5kyymkelr4" path="res://blh_models/glavnoe_meny.tscn" id="4_n1s6t"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yf5fn"]
 albedo_color = Color(1, 0, 0, 1)
