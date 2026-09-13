@@ -1,0 +1,170 @@
+[gd_scene format=3 uid="uid://vvhurrofms8m"]
+
+[ext_resource type="Texture2D" uid="uid://oyeg8j8hjmbc" path="res://kartinki/glavnoe_menu/Untitled.jpg" id="1_a28kp"]
+[ext_resource type="Script" uid="uid://drqoodt6fvtoq" path="res://script/glav_menu.gd" id="2_dc3yi"]
+[ext_resource type="Texture2D" uid="uid://bbnhxgsxkkd6y" path="res://kartinki/glavnoe_menu/Untitled1.jpg" id="3_0qlqy"]
+[ext_resource type="Texture2D" uid="uid://bcsd382eiaqdp" path="res://kartinki/glavnoe_menu/Untitled2.jpg" id="4_u8x85"]
+[ext_resource type="Texture2D" uid="uid://bs4d7ov5c03nq" path="res://kartinki/glavnoe_menu/Untitled3.jpg" id="5_1pgix"]
+[ext_resource type="Texture2D" uid="uid://datssvodqba26" path="res://kartinki/glavnoe_menu/Untitled4.jpg" id="6_7tgow"]
+[ext_resource type="Texture2D" uid="uid://cijtcge8hnvny" path="res://kartinki/glavnoe_menu/Untitled5.jpg" id="7_1iplw"]
+[ext_resource type="Texture2D" uid="uid://cc17glafvqoi8" path="res://kartinki/glavnoe_menu/Untitled6.jpg" id="8_iegs6"]
+[ext_resource type="Texture2D" uid="uid://6h5qabs6r6qi" path="res://kartinki/anim/pomehi/2644234.webp" id="9_wltnj"]
+[ext_resource type="Texture2D" uid="uid://btucuhh03wn0" path="res://kartinki/anim/pomehi/2644235.webp" id="10_77scy"]
+[ext_resource type="Texture2D" uid="uid://bx3uc76v6qj3h" path="res://kartinki/anim/pomehi/2644236.webp" id="11_pbmir"]
+[ext_resource type="Texture2D" uid="uid://dhyg46oq1y85" path="res://kartinki/anim/pomehi/2644237.webp" id="12_q5tim"]
+[ext_resource type="Texture2D" uid="uid://dwh0vt7jiqkug" path="res://kartinki/anim/pomehi/2644238.webp" id="13_p6uqo"]
+[ext_resource type="Texture2D" uid="uid://cx34bug1ri8r3" path="res://kartinki/anim/pomehi/2644239.webp" id="14_aagpa"]
+[ext_resource type="Texture2D" uid="uid://b6rvtui4doo3c" path="res://kartinki/anim/pomehi/2644240.webp" id="15_gft35"]
+[ext_resource type="Texture2D" uid="uid://ya58cxvyv75f" path="res://kartinki/anim/pomehi/2644241.webp" id="16_htine"]
+[ext_resource type="Script" uid="uid://bdvwixmpudnh5" path="res://script/canvas_layer_GM.gd" id="17_77scy"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_wltnj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_77scy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_pbmir")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_q5tim")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_p6uqo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_aagpa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_gft35")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_htine")
+}],
+"loop": 1,
+"name": &"pomehi",
+"speed": 14.0
+}]
+
+[node name="Node2D" type="Node" unique_id=320183311]
+
+[node name="Control" type="CanvasLayer" parent="." unique_id=1720310716]
+
+[node name="Untitled" type="Sprite2D" parent="Control" unique_id=1361523222]
+position = Vector2(576, 324)
+scale = Vector2(0.6010417, 0.6018519)
+texture = ExtResource("1_a28kp")
+script = ExtResource("2_dc3yi")
+photos = Array[Texture2D]([ExtResource("3_0qlqy"), ExtResource("4_u8x85"), ExtResource("5_1pgix"), ExtResource("6_7tgow"), ExtResource("7_1iplw"), ExtResource("8_iegs6"), ExtResource("1_a28kp")])
+special_photo_index = 6
+special_delay = 5.0
+
+[node name="Untitled1" type="Sprite2D" parent="Control" unique_id=1340256606]
+visible = false
+light_mask = 2
+position = Vector2(576.5, 325)
+scale = Vector2(0.6015625, 0.6037037)
+texture = ExtResource("3_0qlqy")
+
+[node name="Untitled2" type="Sprite2D" parent="Control" unique_id=240469053]
+visible = false
+position = Vector2(578.5, 327)
+scale = Vector2(0.60364586, 0.6074074)
+texture = ExtResource("4_u8x85")
+
+[node name="Untitled3" type="Sprite2D" parent="Control" unique_id=782462556]
+visible = false
+position = Vector2(577, 325.50003)
+scale = Vector2(0.60208327, 0.6046297)
+texture = ExtResource("5_1pgix")
+
+[node name="Untitled4" type="Sprite2D" parent="Control" unique_id=63380458]
+visible = false
+position = Vector2(576.5, 324.5)
+scale = Vector2(0.6015625, 0.6027778)
+texture = ExtResource("6_7tgow")
+
+[node name="Untitled5" type="Sprite2D" parent="Control" unique_id=443400812]
+visible = false
+position = Vector2(577.5, 322.5)
+scale = Vector2(0.6026042, 0.59907407)
+texture = ExtResource("7_1iplw")
+
+[node name="Untitled6" type="Sprite2D" parent="Control" unique_id=337495442]
+visible = false
+position = Vector2(576.5, 322.5)
+scale = Vector2(0.6015625, 0.59907407)
+texture = ExtResource("8_iegs6")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Control" unique_id=141907436]
+light_mask = 0
+position = Vector2(576, 324.00003)
+scale = Vector2(1.4525, 1.4577777)
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+animation = &"pomehi"
+autoplay = "pomehi"
+frame_progress = 0.54044574
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=511313217 node_paths=PackedStringArray("new_game_button", "continue_button", "quit_button")]
+layer = 2
+script = ExtResource("17_77scy")
+new_game_button = NodePath("Button")
+continue_button = NodePath("Button2")
+quit_button = NodePath("Button3")
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=1448517938]
+top_level = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 17.0
+offset_top = 15.0
+offset_right = -210.0
+offset_bottom = -534.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 72
+text = "Five nights at BANYA"
+
+[node name="Button" type="Button" parent="CanvasLayer" unique_id=371329124]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 371.0
+offset_right = -707.0
+offset_bottom = -199.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 42
+text = "Новая игра"
+
+[node name="Button2" type="Button" parent="CanvasLayer" unique_id=1530762773]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 7.0
+offset_top = 462.0
+offset_right = -705.0
+offset_bottom = -108.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 42
+text = "Продолжить"
+
+[node name="Button3" type="Button" parent="CanvasLayer" unique_id=147229974]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_top = 549.0
+offset_right = -705.0
+offset_bottom = -22.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 42
+text = "Выйти"

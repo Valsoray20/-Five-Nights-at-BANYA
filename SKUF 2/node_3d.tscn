@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://csmp8f6ujymkl"]
+
+[ext_resource type="PackedScene" uid="uid://b76ynbdpr1oyi" path="res://SKUF 2/Untitle_SKELET_ANIMATRON — копия.fbx" id="1_a202f"]
+
+[node name="Node3D" type="Node3D" unique_id=2140383957]
+
+[node name="Untitle_SKELET_ANIMATRON — копия" parent="." unique_id=1174252220 instance=ExtResource("1_a202f")]
+transform = Transform3D(-0.90092635, 0, -0.43397206, 0, 1, 0, 0.43397206, 0, -0.90092635, 6.0201035, 0.29650998, -0.114599705)

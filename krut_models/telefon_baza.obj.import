@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://hob8is2ns0bl"
+path="res://.godot/imported/telefon_baza.obj-9c4ce4283f18d15411b851bd3527bd37.mesh"
+
+[deps]
+
+files=["res://.godot/imported/telefon_baza.obj-9c4ce4283f18d15411b851bd3527bd37.mesh"]
+
+source_file="res://krut_models/telefon_baza.obj"
+dest_files=["res://.godot/imported/telefon_baza.obj-9c4ce4283f18d15411b851bd3527bd37.mesh", "res://.godot/imported/telefon_baza.obj-9c4ce4283f18d15411b851bd3527bd37.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://c4l25iv7rdd30"]
+
+[node name="StaticBody3D" type="StaticBody3D" unique_id=57465446]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=116590692]
